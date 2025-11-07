@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>IQBAL MEMORIAL ENGLISH MEDIUM PUBLIC HIGH SCHOOL — Gushi Kupwara</title>
+  <meta name="description" content="IQBAL MEMORIAL ENGLISH MEDIUM PUBLIC HIGH SCHOOL, Gushi Kupwara — Nursery to Class 10. Notices, Results, Gallery, Admissions."/>
+  <link rel="icon" href="data:;base64,iVBORw0KGgo=">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --blue:#0b67d0; --gold:#d4a017; --muted:#6b7280; --bg:#f7fafc;
+    }
+    *{box-sizing:border-box;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;}
+    body{margin:0;background:var(--bg);color:#0f1724;line-height:1.45}
+    header{background:linear-gradient(90deg, rgba(11,103,208,0.08), rgba(11,103,208,0.02));backdrop-filter: blur(4px);padding:18px 20px;position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(15,23,36,0.04)}
+    .container{max-width:1100px;margin:0 auto;padding:20px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:64px;height:64px;border-radius:10px;background:linear-gradient(135deg,var(--blue),#7b61ff);display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(11,103,208,0.12)}
+    h1{margin:0;font-size:20px}
+    .slogan{font-size:14px;color:var(--muted);margin-top:6px;font-family: 'Segoe UI', Tahoma, 'Noto Nastaliq Urdu', serif;direction: rtl}
+    nav{margin-left:auto;display:flex;gap:12px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;font-size:14px}
+    nav a:hover{background:#fff;border:1px solid rgba(15,23,36,0.06);color:var(--blue)}
+    .hero{display:flex;gap:30px;align-items:center;padding:36px 0}
+    .hero-left{flex:1}
+    .hero h2{font-size:28px;margin:0 0 8px 0}
+    .lead{color:var(--muted);margin-bottom:12px}
+    .cta{display:flex;gap:10px;margin-top:12px}
+    .btn{display:inline-block;padding:10px 14px;border-radius:8px;text-decoration:none;font-weight:600}
+    .btn-primary{background:var(--blue);color:#fff}
+    .btn-ghost{background:#fff;border:1px solid rgba(15,23,36,0.06);color:var(--muted)}
+    .card{background:#fff;padding:16px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.04);}
+    .grid{display:grid;gap:16px}
+    .cols-3{grid-template-columns:repeat(3,1fr)}
+    .cols-2{grid-template-columns:repeat(2,1fr)}
+    section{padding:28px 0}
+    .muted{color:var(--muted);font-size:14px}
+    footer{padding:20px 0;text-align:center;color:var(--muted);font-size:13px}
+    /* Notices list */
+    .notices-list{display:flex;flex-direction:column;gap:10px;margin-top:10px}
+    .notice{padding:12px;border-radius:10px;border-left:4px solid var(--blue);background:linear-gradient(90deg, rgba(11,103,208,0.03), transparent)}
+    .meta{font-size:13px;color:var(--muted)}
+    /* admin modal simple */
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:rgba(2,6,23,0.5);z-index:60}
+    .modal.show{display:flex}
+    .modal .modal-card{width:100%;max-width:720px;background:#fff;padding:18px;border-radius:12px}
+    input,textarea,select{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(15,23,36,0.08);font-size:14px}
+    label{font-size:13px;color:var(--muted);display:block;margin-bottom:6px}
+    .flex{display:flex;gap:10px;align-items:center}
+    .space-y-2>* + *{margin-top:8px}
+    .gallery{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+    .gallery img{width:100%;height:130px;object-fit:cover;border-radius:8px}
+    @media (max-width:900px){.cols-3{grid-template-columns:repeat(2,1fr)}.gallery{grid-template-columns:repeat(2,1fr)}nav{display:none}.brand{gap:10px}}
+    @media (max-width:520px){.hero{flex-direction:column}.hero-right{order:-1}.cols-3{grid-template-columns:1fr}.gallery img{height:100px}h1{font-size:18px}}
+    .ticker{background:linear-gradient(90deg, rgba(212,160,23,0.06), transparent);padding:8px 12px;border-radius:8px;display:flex;align-items:center;gap:10px;overflow:hidden}
+    .ticker span{white-space:nowrap;display:inline-block;animation:scroll 18s linear infinite}
+    @keyframes scroll{0%{transform:translateX(100%)}100%{transform:translateX(-100%)}} 
+    .small{font-size:13px}
+    .badge{background:var(--gold);color:#fff;padding:6px 8px;border-radius:999px;font-weight:600;font-size:13px}
+    .muted-2{color:#94a3b8}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container" style="display:flex;align-items:center">
+      <div class="brand">
+        <div class="logo">IQ</div>
+        <div>
+          <h1>IQBAL MEMORIAL ENGLISH MEDIUM PUBLIC HIGH SCHOOL</h1>
+          <div class="slogan">عِلم کی بُنیاد، اقدار کی روش</div>
+          <div class="muted small">Gushi, Kupwara — Nursery to Class 10</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#academics">Academics</a>
+        <a href="#notices">Notices</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+        <a href="#" id="adminBtn" title="Admin">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <div class="card">
+          <h2>Welcome to IQBAL MEMORIAL SCHOOL</h2>
+          <p class="lead muted">Committed to nurturing knowledge and values. We offer quality education from Nursery up to Class 10 with a focus on holistic growth and strong community roots.</p>
+          <div class="cta">
+            <a class="btn btn-primary" href="#notices">Latest Notices</a>
+            <a class="btn btn-ghost" href="#admissions">Admissions</a>
+          </div>
+          <div style="margin-top:12px" class="ticker"><strong class="badge">📢 Latest:</strong> <span id="tickerText">No notices yet</span></div>
+        </div>
+
+        <div style="margin-top:16px" class="grid cols-3">
+          <div class="card small">
+            <div class="muted-2">Principal's Message</div>
+            <div style="font-weight:600;margin-top:6px">Education builds character — our effort is to ensure every child shines.</div>
+          </div>
+          <div class="card small">
+            <div class="muted-2">Quick Links</div>
+            <div style="margin-top:6px"><a href="#notices">Notices</a> · <a href="#gallery">Gallery</a> · <a href="#contact">Contact</a></div>
+          </div>
+          <div class="card small">
+            <div class="muted-2">School Hours</div>
+            <div style="margin-top:6px">Mon–Fri: 9:00 AM – 3:00 PM</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-right card" style="width:320px">
+        <div style="font-weight:600;margin-bottom:8px">Admissions Open</div>
+        <p class="muted small">Nursery to Class 10 — Visit our office to apply. Documents required: Birth certificate, 2 photos, previous records (if any).</p>
+        <div style="margin-top:12px"><a class="btn btn-primary" href="#contact">Contact Admissions</a></div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h3>About Us</h3>
+      <div class="card" style="margin-top:12px">
+        <p class="muted">IQBAL MEMORIAL SCHOOL is a community-focused institution in Gushi, Kupwara. We combine academic rigor with values education, preparing students for both examinations and life.</p>
+        <div style="margin-top:12px" class="grid cols-2">
+          <div>
+            <strong>Vision</strong>
+            <p class="muted small">To be a center of excellence where every child receives quality education rooted in values.</p>
+          </div>
+          <div>
+            <strong>Mission</strong>
+            <p class="muted small">Provide inclusive, affordable education with dedicated teachers and community participation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="academics">
+      <h3>Academics</h3>
+      <div class="card" style="margin-top:12px">
+        <p class="muted">We follow a child-centered curriculum up to Class 10. Emphasis on core subjects: English, Mathematics, Science, Social Studies, and additional co-curricular activities.</p>
+        <div style="margin-top:12px" class="grid cols-3">
+          <div class="small card"><strong>Classes</strong><div class="muted small" style="margin-top:6px">Nursery — X</div></div>
+          <div class="small card"><strong>Exams</strong><div class="muted small" style="margin-top:6px">Term exams, annual assessments</div></div>
+          <div class="small card"><strong>Teachers</strong><div class="muted small" style="margin-top:6px">Qualified local staff with continuous training</div></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="notices">
+      <h3>Notices & Results</h3>
+      <div class="card" style="margin-top:12px">
+        <div class="flex" style="justify-content:space-between;align-items:center">
+          <div class="muted small">Official announcements, date sheets, and result PDFs will appear here.</div>
+          <div><button class="btn btn-ghost" id="addNoticeBtn">Add Notice (Admin)</button></div>
+        </div>
+        <div id="noticesList" class="notices-list"></div>
+      </div>
+    </section>
+
+    <section id="testimonials">
+      <h3>Testimonials</h3>
+      <div class="card" style="margin-top:12px">
+        <div id="testimonialsList" class="notices-list"></div>
+        <div style="margin-top:12px" class="card small">
+          <div class="muted-2">Leave a testimonial</div>
+          <div class="space-y-2" style="margin-top:8px">
+            <input id="tName" placeholder="Your name (or parent)"/>
+            <textarea id="tText" placeholder="Your message" rows="3"></textarea>
+            <div style="text-align:right"><button class="btn btn-primary" id="saveTestimonial">Submit</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <h3>Gallery</h3>
+      <div class="card" style="margin-top:12px">
+        <div class="gallery" id="galleryGrid"></div>
+        <div style="margin-top:10px" class="muted small">Use Admin → Upload to add photos to the gallery.</div>
+      </div>
+    </section>
+
+    <section id="admissions">
+      <h3>Admissions</h3>
+      <div class="card" style="margin-top:12px">
+        <p class="muted">Admissions for Nursery to Class 10. Visit the school office with required documents. You may also call or email - contact info below.</p>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h3>Contact</h3>
+      <div class="card" style="margin-top:12px;display:flex;gap:12px;flex-wrap:wrap;align-items:center">
+        <div style="flex:1;min-width:240px">
+          <strong>Address</strong>
+          <div class="muted small" style="margin-top:6px">Gushi, Kupwara, Jammu & Kashmir</div>
+          <div style="margin-top:8px"><strong>Email</strong><div class="muted small">info@iqbalmemorialschool.in</div></div>
+          <div style="margin-top:8px"><strong>Phone</strong><div class="muted small">+91-00000-00000</div></div>
+        </div>
+        <div style="flex:1;min-width:240px">
+          <strong>Contact Form</strong>
+          <div style="margin-top:8px" class="space-y-2">
+            <input id="cname" placeholder="Your name"/>
+            <input id="cemail" placeholder="Email"/>
+            <textarea id="cmsg" rows="3" placeholder="Message"></textarea>
+            <div style="text-align:right"><button class="btn btn-primary" id="sendMsg">Send</button></div>
+            <div id="formResp" class="muted small" style="margin-top:6px"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> IQBAL MEMORIAL ENGLISH MEDIUM PUBLIC HIGH SCHOOL — Gushi Kupwara · Designed for local schools · You can edit contact details later.
+    </footer>
+  </main>
+
+  <!-- Admin modal -->
+  <div id="adminModal" class="modal" aria-hidden="true">
+    <div class="modal-card card">
+      <h3>Admin Panel</h3>
+      <div class="muted small">Manage Notices, Results (PDF), Gallery images, and Testimonials. Data is stored on this browser (localStorage) — to publish permanently upload files to your web host later.</div>
+      <div style="margin-top:12px" class="space-y-2">
+        <label>Admin password</label>
+        <input id="adminPass" placeholder="Enter password (default: admin123)"/>
+        <div class="flex" style="justify-content:flex-end">
+          <button class="btn btn-ghost" id="closeAdmin">Close</button>
+          <button class="btn btn-primary" id="unlockAdmin">Unlock</button>
+        </div>
+
+        <div id="adminControls" style="display:none;margin-top:12px">
+          <hr/>
+          <label>Notice title</label><input id="noticeTitle" placeholder="Eg: Date sheet for class 10"/>
+          <label>Notice text</label><textarea id="noticeText" rows="3"></textarea>
+          <label>Upload file (PDF/image) <small class="muted">optional</small></label>
+          <input id="noticeFile" type="file" accept=".pdf,image/*"/>
+          <div style="text-align:right"><button class="btn btn-primary" id="saveNotice">Save Notice</button></div>
+
+          <hr/>
+          <label>Upload gallery images</label><input id="galleryFiles" type="file" accept="image/*" multiple/>
+          <div style="text-align:right"><button class="btn btn-primary" id="saveGallery">Upload Photos</button></div>
+
+          <hr/>
+          <label>Clear all stored site data</label>
+          <div style="text-align:right"><button class="btn btn-ghost" id="clearData">Clear Data</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+<script>
+// Utilities for localStorage-managed site content (simple CMS-like)
+const LS = {
+  noticesKey:'iq_notices_v1',
+  galleryKey:'iq_gallery_v1',
+  testKey:'iq_testimonials_v1'
+};
+
+function el(id){return document.getElementById(id)}
+
+function formatDate(ts){const d=new Date(ts);return d.toLocaleString()}
+
+function loadNotices(){
+  const raw = localStorage.getItem(LS.noticesKey);
+  const arr = raw ? JSON.parse(raw) : [];
+  const container = el('noticesList'); container.innerHTML='';
+  if(arr.length===0){container.innerHTML='<div class="muted small">No notices yet.</div>'; el('tickerText').innerText='No notices yet'; return;}
+  arr.slice().reverse().forEach(n=>{
+    const div = document.createElement('div'); div.className='notice';
+    let inner = `<div style="display:flex;justify-content:space-between"><div style="font-weight:600">${escapeHtml(n.title)}</div><div class="meta">${formatDate(n.ts)}</div></div>`;
+    inner += `<div class="muted small" style="margin-top:6px">${escapeHtml(n.text)}</div>`;
+    if(n.fileName){
+      inner += `<div style="margin-top:8px"><a href="${n.fileUrl}" target="_blank" class="small">📄 ${escapeHtml(n.fileName)}</a></div>`;
+    }
+    div.innerHTML = inner;
+    container.appendChild(div);
+  });
+  el('tickerText').innerText = arr.length ? arr[arr.length-1].title : 'No notices yet';
+}
+
+function loadGallery(){
+  const raw = localStorage.getItem(LS.galleryKey);
+  const arr = raw ? JSON.parse(raw) : [];
+  const g = el('galleryGrid'); g.innerHTML='';
+  if(arr.length===0){g.innerHTML='<div class="muted small">No photos yet.</div>'; return;}
+  arr.slice().reverse().forEach(img=>{
+    const i = document.createElement('img'); i.src = img.dataUrl; i.alt = img.name; g.appendChild(i);
+  });
+}
+
+function loadTestimonials(){
+  const raw = localStorage.getItem(LS.testKey);
+  const arr = raw ? JSON.parse(raw) : [];
+  const container = el('testimonialsList'); container.innerHTML='';
+  if(arr.length===0){container.innerHTML='<div class="muted small">No testimonials yet.</div>'; return;}
+  arr.slice().reverse().forEach(t=>{
+    const d = document.createElement('div'); d.className='card notice';
+    d.innerHTML = `<div style="font-weight:600">${escapeHtml(t.name)}</div><div class="meta" style="margin-top:6px">${formatDate(t.ts)}</div><div class="muted small" style="margin-top:8px">${escapeHtml(t.text)}</div>`;
+    container.appendChild(d);
+  });
+}
+
+// escape to prevent simple HTML injection
+function escapeHtml(s){ return (''+s).replace(/[&<>"']/g, function(m){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',\"'\":'&#39;'}[m] }) }
+
+// Testimonials submit
+el('saveTestimonial').addEventListener('click', ()=>{
+  const name = el('tName').value.trim() || 'Anonymous';
+  const text = el('tText').value.trim();
+  if(!text){ alert('Write a message first'); return; }
+  const raw = localStorage.getItem(LS.testKey); const arr = raw?JSON.parse(raw):[];
+  arr.push({name,text,ts:Date.now()}); localStorage.setItem(LS.testKey, JSON.stringify(arr));
+  el('tName').value=''; el('tText').value=''; loadTestimonials();
+});
+
+// Contact form (local only)
+el('sendMsg').addEventListener('click', ()=>{
+  const name = el('cname').value.trim(); const email=el('cemail').value.trim(); const msg = el('cmsg').value.trim();
+  if(!name || !email || !msg){ el('formResp').innerText='Please complete all fields.'; return; }
+  el('formResp').innerText='Message saved locally. Use email to contact school administrators.';
+  el('cname').value=''; el('cemail').value=''; el('cmsg').value='';
+});
+
+// Admin modal controls
+el('adminBtn').addEventListener('click', ()=>{ el('adminModal').classList.add('show'); el('adminModal').setAttribute('aria-hidden','false'); });
+el('closeAdmin').addEventListener('click', ()=>{ el('adminModal').classList.remove('show'); el('adminModal').setAttribute('aria-hidden','true'); });
+el('unlockAdmin').addEventListener('click', ()=>{
+  const pass = el('adminPass').value || '';
+  if(pass === 'admin123'){ el('adminControls').style.display='block'; el('adminPass').style.display='none'; el('unlockAdmin').style.display='none'; }
+  else alert('Wrong password. Default is admin123');
+});
+
+// Save notice (convert file to dataURL if any)
+el('saveNotice').addEventListener('click', ()=>{
+  const title = el('noticeTitle').value.trim() || 'Notice';
+  const text = el('noticeText').value.trim() || '';
+  const fileInput = el('noticeFile');
+  if(fileInput.files.length===0){
+    saveNoticeToLS(title,text,null,null);
+  } else {
+    const f = fileInput.files[0];
+    const reader = new FileReader();
+    reader.onload = function(e){ saveNoticeToLS(title,text,f.name,e.target.result); }
+    reader.readAsDataURL(f);
+  }
+  el('noticeTitle').value=''; el('noticeText').value=''; el('noticeFile').value='';
+  loadNotices();
+});
+
+function saveNoticeToLS(title,text,fileName,fileUrl){
+  const raw = localStorage.getItem(LS.noticesKey); const arr = raw?JSON.parse(raw):[];
+  arr.push({title,text,fileName,fileUrl,ts:Date.now()}); localStorage.setItem(LS.noticesKey, JSON.stringify(arr));
+}
+
+// Gallery upload
+el('saveGallery').addEventListener('click', ()=>{
+  const files = el('galleryFiles').files;
+  if(!files || files.length===0){ alert('Select images first'); return; }
+  const arrRaw = localStorage.getItem(LS.galleryKey); const imgs = arrRaw?JSON.parse(arrRaw):[];
+  let loaded = 0;
+  for(let i=0;i<files.length;i++){
+    const f = files[i];
+    const reader = new FileReader();
+    reader.onload = function(e){
+      imgs.push({name:f.name,dataUrl:e.target.result,ts:Date.now()});
+      loaded++; if(loaded===files.length){ localStorage.setItem(LS.galleryKey, JSON.stringify(imgs)); el('galleryFiles').value=''; loadGallery(); alert('Photos uploaded locally.'); }
+    }
+    reader.readAsDataURL(f);
+  }
+});
+
+// Clear data
+el('clearData').addEventListener('click', ()=>{
+  if(confirm('This will remove all stored notices, gallery and testimonials from this browser. Continue?')){
+    localStorage.removeItem(LS.noticesKey); localStorage.removeItem(LS.galleryKey); localStorage.removeItem(LS.testKey);
+    loadNotices(); loadGallery(); loadTestimonials(); alert('Data cleared.');
+  }
+});
+
+// Initialize page content
+function init(){ el('year').innerText = new Date().getFullYear(); loadNotices(); loadGallery(); loadTestimonials(); }
+init();
+
+// small UI event bindings
+el('addNoticeBtn').addEventListener('click', ()=>{ el('adminModal').classList.add('show'); el('adminModal').setAttribute('aria-hidden','false'); el('adminPass').focus(); });
+
+// basic keyboard escape to close admin
+document.addEventListener('keydown', e=>{ if(e.key==='Escape'){ el('adminModal').classList.remove('show'); el('adminModal').setAttribute('aria-hidden','true'); } });
+
+// friendly touch: if user clicks outside modal card, close
+document.getElementById('adminModal').addEventListener('click', function(evt){ if(evt.target===this){ this.classList.remove('show'); this.setAttribute('aria-hidden','true'); } });
+
+// sample demo data (only if empty) — to help first view
+if(!localStorage.getItem(LS.noticesKey)){
+  saveNoticeToLS('Welcome to IQBAL MEMORIAL SCHOOL','Website created. Use Admin → Upload to add notices, results and images.',null,null);
+  loadNotices();
+}
+
+</script>
+</body>
+</html>
